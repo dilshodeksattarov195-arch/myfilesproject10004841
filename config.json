@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "clustercync",
+        "uuid": 47374026,
+        "checksum": "hvydut"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": true,
+        "mode": "production"
+    }
+}
